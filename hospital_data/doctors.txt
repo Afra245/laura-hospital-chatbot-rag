@@ -1,0 +1,49 @@
+HOSPITAL DOCTOR LIST - LAURA Knowledge Base
+===========================================
+
+Dr. Sarah Mitchell - General Physician
+- OPD Timings: Mon, Wed, Fri - 9:00 AM to 1:00 PM
+- Room: Block A, Ground Floor, Room 101
+- Contact: Ext 201
+
+Dr. James Chen - Cardiologist
+- OPD Timings: Tue, Thu - 10:00 AM to 2:00 PM
+- Room: Block A, First Floor, Room 205
+- Contact: Ext 205
+
+Dr. Emily Rodriguez - Neurologist
+- OPD Timings: Mon, Wed - 2:00 PM to 5:00 PM
+- Room: Block B, First Floor, Room 212
+- Contact: Ext 212
+
+Dr. Michael Thompson - Orthopedic Surgeon
+- OPD Timings: Tue, Thu, Sat - 9:00 AM to 12:00 PM
+- Room: Block B, Ground Floor, Room 115
+- Contact: Ext 215
+
+Dr. Priya Sharma - Pediatrician
+- OPD Timings: Mon to Fri - 10:00 AM to 4:00 PM
+- Room: Block C, Ground Floor, Room 103
+- Contact: Ext 203
+
+Dr. Robert Kim - Gastroenterologist
+- OPD Timings: Wed, Fri - 11:00 AM to 3:00 PM
+- Room: Block A, First Floor, Room 208
+- Contact: Ext 208
+
+Dr. Lisa Wang - Dermatologist
+- OPD Timings: Tue, Thu - 9:00 AM to 1:00 PM
+- Room: Block C, First Floor, Room 305
+- Contact: Ext 305
+
+Dr. David Foster - ENT Specialist
+- OPD Timings: Mon, Wed, Fri - 2:00 PM to 6:00 PM
+- Room: Block B, First Floor, Room 218
+- Contact: Ext 218
+
+Dr. Anita Patel - Gynecologist
+- OPD Timings: Tue, Thu, Sat - 9:00 AM to 2:00 PM
+- Room: Block C, First Floor, Room 310
+- Contact: Ext 310
+
+NOTE: For doctor availability on specific dates, please contact the reception or use our appointment booking system.

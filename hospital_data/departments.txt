@@ -1,0 +1,42 @@
+HOSPITAL DEPARTMENTS - LAURA Knowledge Base
+===========================================
+
+GENERAL MEDICINE (Block A, Ground Floor)
+- Handles routine check-ups, fever, cough, cold, minor ailments
+- OPD: 8:00 AM - 4:00 PM (Mon-Sat)
+
+CARDIOLOGY (Block A, First Floor)
+- Heart-related conditions, ECG, stress tests
+- OPD: 9:00 AM - 2:00 PM (Tue, Thu)
+
+NEUROLOGY (Block B, First Floor)
+- Brain and nerve disorders, headaches, seizures
+- OPD: 2:00 PM - 5:00 PM (Mon, Wed)
+
+ORTHOPEDICS (Block B, Ground Floor)
+- Bone, joint, and muscle problems
+- OPD: 9:00 AM - 12:00 PM (Tue, Thu, Sat)
+
+PEDIATRICS (Block C, Ground Floor)
+- Children up to 18 years
+- OPD: 10:00 AM - 4:00 PM (Mon-Fri)
+
+GASTROENTEROLOGY (Block A, First Floor)
+- Digestive system, stomach, liver
+- OPD: 11:00 AM - 3:00 PM (Wed, Fri)
+
+DERMATOLOGY (Block C, First Floor)
+- Skin, hair, and nail conditions
+- OPD: 9:00 AM - 1:00 PM (Tue, Thu)
+
+ENT (Block B, First Floor)
+- Ear, nose, throat, and hearing
+- OPD: 2:00 PM - 6:00 PM (Mon, Wed, Fri)
+
+GYNECOLOGY (Block C, First Floor)
+- Women's health, pregnancy care
+- OPD: 9:00 AM - 2:00 PM (Tue, Thu, Sat)
+
+EMERGENCY DEPARTMENT (Main Building, 24/7)
+- Always open for emergencies
+- Direct admission for critical cases

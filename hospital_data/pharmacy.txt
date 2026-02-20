@@ -1,0 +1,37 @@
+HOSPITAL PHARMACY - LAURA Knowledge Base
+========================================
+
+PHARMACY TIMINGS
+- In-house pharmacy: 8:00 AM - 10:00 PM (365 days)
+- Emergency pharmacy: 24/7 (inside Emergency block)
+
+LOCATION
+- Main pharmacy: Ground floor, near main exit
+- Discharge pharmacy: Near billing counter
+- Emergency pharmacy: Inside Emergency department
+
+SERVICES
+- Prescription medicines (hospital doctors only)
+- Over-the-counter items
+- Medical supplies
+- Home delivery (within city, charges apply)
+
+DISCOUNTS
+- 10% for senior citizens (60+)
+- 5% for hospital staff
+- Insurance reimbursement on applicable medicines
+
+PAYMENT
+- Cash, card, UPI accepted
+- Hospital bill can include pharmacy (for inpatients)
+
+REFILL POLICY
+- Prescription required for scheduled drugs
+- Valid for 30 days from date of issue
+- For chronic medicines: bring old prescription
+
+CONTACT
+- Pharmacy: Ext 600
+- Home delivery: Ext 601 (9 AM - 6 PM)
+
+Note: We dispense only prescribed medicines. Our pharmacists do not recommend or substitute without doctor approval.

@@ -1,0 +1,44 @@
+APPOINTMENT BOOKING - LAURA Knowledge Base
+==========================================
+
+OP BOOKING OPTIONS
+
+1. ONLINE (Recommended)
+- Website: www.hospital.com/book
+- App: Hospital App (iOS/Android)
+- Select department → doctor → date → time slot
+- Confirmation via SMS/email
+- Cancel/reschedule: Up to 2 hours before
+
+2. PHONE
+- Call: 1800-XXX-APPT (8 AM - 6 PM)
+- Provide: Patient name, department, preferred doctor
+- Token number given on call
+
+3. WALK-IN
+- Registration counter: 8 AM onwards
+- Same-day slots subject to availability
+- May have longer wait time
+
+OPD TIMINGS
+- Morning: 8:00 AM - 12:00 PM
+- Afternoon: 2:00 PM - 5:00 PM
+- Some departments have evening OPD (check schedule)
+
+WHAT TO BRING
+- Photo ID (Aadhaar, PAN, Passport)
+- Previous medical records (if any)
+- Insurance card (if applicable)
+- Old prescriptions (for follow-up)
+
+REGISTRATION FEE
+- New patient: ₹ 200
+- Follow-up: ₹ 100
+- Specialist: ₹ 300
+
+CANCELLATION
+- Free cancellation up to 2 hours before
+- No-show: Fee may be forfeited
+- Reschedule: Same day possible if slots available
+
+TIP: Book online for faster check-in. Arrive 15 minutes before your slot.

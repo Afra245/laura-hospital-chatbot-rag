@@ -1,0 +1,423 @@
+HOSPITAL KNOWLEDGE BASE - LAURA
+================================
+
+DEPARTMENTS
+-----------
+GENERAL MEDICINE (Block A, Ground Floor)
+- Handles routine check-ups, fever, cough, cold, minor ailments
+- OPD: 8:00 AM - 4:00 PM (Mon-Sat)
+
+CARDIOLOGY (Block A, First Floor)
+- Heart-related conditions, ECG, stress tests
+- OPD: 9:00 AM - 2:00 PM (Tue, Thu)
+
+NEUROLOGY (Block B, First Floor)
+- Brain and nerve disorders, headaches, seizures
+- OPD: 2:00 PM - 5:00 PM (Mon, Wed)
+
+ORTHOPEDICS (Block B, Ground Floor)
+- Bone, joint, and muscle problems
+- OPD: 9:00 AM - 12:00 PM (Tue, Thu, Sat)
+
+PEDIATRICS (Block C, Ground Floor)
+- Children up to 18 years
+- OPD: 10:00 AM - 4:00 PM (Mon-Fri)
+
+GASTROENTEROLOGY (Block A, First Floor)
+- Digestive system, stomach, liver
+- OPD: 11:00 AM - 3:00 PM (Wed, Fri)
+
+DERMATOLOGY (Block C, First Floor)
+- Skin, hair, and nail conditions
+- OPD: 9:00 AM - 1:00 PM (Tue, Thu)
+
+ENT (Block B, First Floor)
+- Ear, nose, throat, and hearing
+- OPD: 2:00 PM - 6:00 PM (Mon, Wed, Fri)
+
+GYNECOLOGY (Block C, First Floor)
+- Women's health, pregnancy care
+- OPD: 9:00 AM - 2:00 PM (Tue, Thu, Sat)
+
+EMERGENCY DEPARTMENT (Main Building, 24/7)
+- Always open for emergencies
+- Direct admission for critical cases
+
+OP TIMINGS (OUTPATIENT)
+-----------------------
+- Morning OPD: 8:00 AM - 12:00 PM
+- Afternoon OPD: 2:00 PM - 5:00 PM
+- Some departments have evening OPD (check schedule)
+- General Medicine: 8:00 AM - 4:00 PM (Mon-Sat)
+- Cardiology: 9:00 AM - 2:00 PM (Tue, Thu)
+- Neurology: 2:00 PM - 5:00 PM (Mon, Wed)
+- Orthopedics: 9:00 AM - 12:00 PM (Tue, Thu, Sat)
+- Pediatrics: 10:00 AM - 4:00 PM (Mon-Fri)
+- Gastroenterology: 11:00 AM - 3:00 PM (Wed, Fri)
+- Dermatology: 9:00 AM - 1:00 PM (Tue, Thu)
+- ENT: 2:00 PM - 6:00 PM (Mon, Wed, Fri)
+- Gynecology: 9:00 AM - 2:00 PM (Tue, Thu, Sat)
+
+EMERGENCY HOURS AND SERVICES
+----------------------------
+EMERGENCY DEPARTMENT - 24/7
+- Location: Main building, Ground floor (clearly marked)
+- Direct entry: Gate 2 for ambulances
+- No appointment needed
+
+EMERGENCY CONTACTS
+- Hospital Emergency: 1800-XXX-HELP (24/7)
+- Ambulance: 108 (Government) or call hospital direct
+- Poison Control: 1800-XXX-POIS
+
+WHAT QUALIFIES AS EMERGENCY
+- Chest pain, heart attack symptoms
+- Difficulty breathing
+- Severe bleeding
+- Unconsciousness
+- Stroke symptoms (face droop, arm weakness, speech difficulty)
+- Severe injury, fractures
+- Poisoning, overdose
+- Severe allergic reaction
+- Childbirth
+- High fever with fits (children)
+- Burns, electrocution
+
+TRIAGE SYSTEM
+- Red: Immediate care (life-threatening)
+- Yellow: Urgent (within 30 min)
+- Green: Can wait (non-urgent)
+
+EMERGENCY REGISTRATION
+- Quick registration at emergency desk
+- Photo ID required
+- Payment can be done later for critical cases
+
+AMBULANCE
+- Hospital ambulance: ₹ 2,500 base + per km
+- ICU ambulance available: ₹ 4,000 base
+- Call reception for booking
+
+APPOINTMENTS
+------------
+OP BOOKING OPTIONS
+
+1. ONLINE (Recommended)
+- Website: www.hospital.com/book
+- App: Hospital App (iOS/Android)
+- Select department → doctor → date → time slot
+- Confirmation via SMS/email
+- Cancel/reschedule: Up to 2 hours before
+
+2. PHONE
+- Call: 1800-XXX-APPT (8 AM - 6 PM)
+- Provide: Patient name, department, preferred doctor
+- Token number given on call
+
+3. WALK-IN
+- Registration counter: 8 AM onwards
+- Same-day slots subject to availability
+- May have longer wait time
+
+WHAT TO BRING
+- Photo ID (Aadhaar, PAN, Passport)
+- Previous medical records (if any)
+- Insurance card (if applicable)
+- Old prescriptions (for follow-up)
+
+REGISTRATION FEE
+- New patient: ₹ 200
+- Follow-up: ₹ 100
+- Specialist: ₹ 300
+
+CANCELLATION
+- Free cancellation up to 2 hours before
+- No-show: Fee may be forfeited
+- Reschedule: Same day possible if slots available
+
+Tip: Book online for faster check-in. Arrive 15 minutes before your slot.
+
+PHARMACY
+--------
+PHARMACY TIMINGS
+- In-house pharmacy: 8:00 AM - 10:00 PM (365 days)
+- Emergency pharmacy: 24/7 (inside Emergency block)
+
+LOCATION
+- Main pharmacy: Ground floor, near main exit
+- Discharge pharmacy: Near billing counter
+- Emergency pharmacy: Inside Emergency department
+
+SERVICES
+- Prescription medicines (hospital doctors only)
+- Over-the-counter items
+- Medical supplies
+- Home delivery (within city, charges apply)
+
+DISCOUNTS
+- 10% for senior citizens (60+)
+- 5% for hospital staff
+- Insurance reimbursement on applicable medicines
+
+PAYMENT
+- Cash, card, UPI accepted
+- Hospital bill can include pharmacy (for inpatients)
+
+REFILL POLICY
+- Prescription required for scheduled drugs
+- Valid for 30 days from date of issue
+- For chronic medicines: bring old prescription
+
+CONTACT
+- Pharmacy: Ext 600
+- Home delivery: Ext 601 (9 AM - 6 PM)
+
+We dispense only prescribed medicines. Our pharmacists do not recommend or substitute without doctor approval.
+
+LABORATORY
+----------
+LAB TIMINGS
+- Sample collection: 7:00 AM - 10:00 AM (fasting tests)
+- General tests: 8:00 AM - 4:00 PM (Mon-Sat)
+- Emergency lab: 24/7
+
+COMMON TESTS & REPORTING TIME
+- CBC (Complete Blood Count): Same day (4-6 hours)
+- Blood Sugar (Fasting/PP): Same day
+- Lipid Profile: Same day
+- Thyroid (TSH): Same day
+- Liver Function Test: Same day
+- Kidney Function Test: Same day
+- ECG: 30 minutes
+- X-Ray: 2-4 hours
+- Ultrasound: Same day (appointment required)
+- MRI/CT: Next day (appointment required)
+
+FASTING REQUIREMENTS
+- Fasting tests: 10-12 hours overnight fasting
+- Lipid profile: 12-14 hours fasting
+- Blood sugar: 8-10 hours fasting
+
+SAMPLE COLLECTION
+- Location: Block D, Ground Floor
+- Token system - collect from registration
+- No appointment needed for routine tests
+- Prescription from doctor required
+
+HOME COLLECTION
+- Available for senior citizens and bedridden
+- Call: Ext 450 (8 AM - 2 PM)
+- Minimum charges apply
+
+REPORT COLLECTION
+- In-person: Lab counter, bring receipt
+- Online: Download from patient portal
+- Reports ready in 24-48 hours for most tests
+
+Contact: Ext 450
+
+ROOM CHARGES
+------------
+ROOM CATEGORIES (Per Day - Base Rate)
+
+GENERAL WARD
+- Shared (4 beds): ₹ 800/day
+- Shared (2 beds): ₹ 1,200/day
+
+SEMI-PRIVATE
+- With attached bathroom: ₹ 2,500/day
+- AC: ₹ 3,000/day
+
+PRIVATE ROOM
+- Standard: ₹ 4,500/day
+- Deluxe: ₹ 6,000/day
+- Suite: ₹ 12,000/day
+
+ICU CHARGES
+- General ICU: ₹ 8,000/day
+- Cardiac ICU: ₹ 10,000/day
+- Neonatal ICU: ₹ 12,000/day
+
+DAY CARE
+- Observation (4-6 hours): ₹ 1,500
+- Minor procedures: ₹ 2,000-5,000
+
+INCLUDED IN ROOM CHARGES
+- Bed and linen
+- Nursing care
+- Basic meals (except suite - à la carte)
+- Housekeeping
+
+EXCLUDED
+- Doctor fees
+- Medicines
+- Lab tests
+- Procedures
+
+Charges subject to change. Confirm at admission. GST extra as applicable.
+Contact reception for room availability: Ext 100.
+
+VISITING HOURS
+--------------
+GENERAL WARDS
+- Time: 4:00 PM - 6:00 PM
+- Visitors: Maximum 2 per patient
+- Location: All general wards, Blocks A, B, C
+
+ICU
+- Morning: 11:00 AM - 11:30 AM
+- Evening: 5:00 PM - 5:30 PM
+- Visitors: 1 per patient only
+- Location: Main building, First floor
+
+PEDIATRIC WARD
+- Parents may stay 24 hours
+- Other visitors: 4:00 PM - 6:00 PM
+- Location: Block C, Ground floor
+
+EMERGENCY
+- Restricted access - only one attendant with patient
+- Waiting area available for family
+- Location: Main building, Ground floor
+
+RULES
+- All visitors must register at reception
+- Wear visitor badge at all times
+- Maintain silence in patient areas
+- Mobile phones on silent mode
+- No children under 12 except in pediatric ward
+- Flowers and outside food not allowed in ICU
+
+INSURANCE
+---------
+TIER 1 (Cashless - Direct Billing)
+- Star Health, HDFC Ergo, ICICI Lombard, Bajaj Allianz
+- United India Insurance, New India Assurance
+- Oriental Insurance, National Insurance
+
+TIER 2 (Reimbursement)
+- SBI General, Royal Sundaram, Kotak Mahindra
+- Reliance General, Future Generali
+
+PROCESS
+1. Bring insurance card and policy details at registration
+2. Pre-authorization required for planned admissions
+3. For emergency: inform within 24 hours
+4. TPA approval needed for cashless claims
+
+DOCUMENTS REQUIRED
+- Insurance card (original)
+- ID proof
+- Pre-authorization form (for planned procedures)
+
+CONTACT
+- Insurance desk: Ground floor, near registration
+- Helpline: Ext 500
+- Email: insurance@hospital.com
+
+Coverage depends on your policy. Please verify with your insurer before visit.
+
+DOCTORS
+-------
+Dr. Sarah Mitchell - General Physician
+- OPD: Mon, Wed, Fri - 9:00 AM to 1:00 PM
+- Room: Block A, Ground Floor, Room 101 | Ext 201
+
+Dr. James Chen - Cardiologist
+- OPD: Tue, Thu - 10:00 AM to 2:00 PM
+- Room: Block A, First Floor, Room 205 | Ext 205
+
+Dr. Emily Rodriguez - Neurologist
+- OPD: Mon, Wed - 2:00 PM to 5:00 PM
+- Room: Block B, First Floor, Room 212 | Ext 212
+
+Dr. Michael Thompson - Orthopedic Surgeon
+- OPD: Tue, Thu, Sat - 9:00 AM to 12:00 PM
+- Room: Block B, Ground Floor, Room 115 | Ext 215
+
+Dr. Priya Sharma - Pediatrician
+- OPD: Mon to Fri - 10:00 AM to 4:00 PM
+- Room: Block C, Ground Floor, Room 103 | Ext 203
+
+Dr. Robert Kim - Gastroenterologist
+- OPD: Wed, Fri - 11:00 AM to 3:00 PM
+- Room: Block A, First Floor, Room 208 | Ext 208
+
+Dr. Lisa Wang - Dermatologist
+- OPD: Tue, Thu - 9:00 AM to 1:00 PM
+- Room: Block C, First Floor, Room 305 | Ext 305
+
+Dr. David Foster - ENT Specialist
+- OPD: Mon, Wed, Fri - 2:00 PM to 6:00 PM
+- Room: Block B, First Floor, Room 218 | Ext 218
+
+Dr. Anita Patel - Gynecologist
+- OPD: Tue, Thu, Sat - 9:00 AM to 2:00 PM
+- Room: Block C, First Floor, Room 310 | Ext 310
+
+For doctor availability on specific dates, contact reception or use the appointment booking system.
+
+DISCHARGE PROCEDURE
+-------------------
+1. DOCTOR'S DISCHARGE ORDER
+- Attending doctor approves discharge
+- Discharge summary prepared (1-2 hours)
+- Nursing staff informs patient/relative
+
+2. BILLING CLEARANCE
+- Collect final bill from billing counter (Ground floor)
+- Clear all dues: room, medicines, procedures
+- Payment: Cash, card, UPI, insurance
+- Get payment receipt
+
+3. PHARMACY (if prescribed)
+- Take discharge prescription to pharmacy
+- Collect medicines for home care
+- Keep bill for insurance claim
+
+4. DOCUMENT COLLECTION
+- Discharge summary (from nursing station)
+- Prescription
+- Lab reports (if pending)
+- X-ray/CD of scans (request at medical records)
+
+5. CHECKOUT
+- Return hospital ID card
+- Collect belongings
+- Wheelchair assistance available on request
+- Nursing staff signs off
+
+TYPICAL TIMELINE
+- 2-4 hours from doctor's order to discharge
+- Morning discharges faster; afternoon may have delays
+
+FOLLOW-UP
+- Date and time given on discharge summary
+- Book follow-up appointment before leaving
+- Emergency contact numbers provided
+
+Billing: Ext 400 | Medical records: Ext 405 | Patient care: Ext 410
+
+POLICIES AND CONTACT
+--------------------
+SILENCE POLICY: Maintain silence in corridors and patient areas. Mobile phones on silent.
+
+SMOKING & ALCOHOL: Strictly prohibited within hospital premises. Designated smoking area outside main gate (50 meters).
+
+PARKING: Free parking for patients and visitors. Basement B1: 2-wheelers | B2: 4-wheelers. Valet available at main entrance (charges apply).
+
+IDENTIFICATION: Patients must carry hospital ID card. Visitors must register at reception and wear visitor badge.
+
+PAYMENT: Cash, card, UPI accepted. Insurance claims processed at billing counter. Payment required before discharge.
+
+LOST & FOUND: Report at main reception. Items kept for 30 days.
+
+CONTACT & LOCATION
+- Main Reception: Ground floor, near main entrance | Ext 100
+- Emergency: Gate 2, Ground floor | Ext 200
+- Billing: Ground floor, near exit | Ext 400
+- Insurance desk: Ground floor, near registration | Ext 500
+- Ambulance/Helpline: 1800-XXX-HELP
+- General enquiries: info@hospital.com
+- Hospital address: 123 Medical Complex, Health City
+- Blocks: A (General), B (Specialty), C (Pediatrics), D (Lab/Diagnostics)
